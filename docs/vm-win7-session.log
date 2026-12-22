@@ -1,0 +1,658 @@
+[2026-12-22 20:45:37.543] [auto] Zapret2 Auto 5.0.0 · автоподбор обхода DPI для Windows.
+[2026-12-22 20:45:37.559] [auto] ОС: Windows 6.1.7601 · WARP отключён (нужен Windows 10/11).
+[2026-12-22 20:45:37.559] [auto] Сеть: Подключение по локальной сети · 192.168.128.2.
+[2026-12-22 20:45:37.559] [auto] Движок winws2 1.0.9 проверен (SHA-256).
+[2026-12-22 20:45:37.590] [auto] Проверяю доступ без обхода…
+[2026-12-22 20:45:39.384] [auto] Напрямую недоступны: X (Twitter). Можно запускать автоподбор.
+[2026-12-22 20:45:53.751] [auto] Запускаю автоподбор…
+[2026-12-22 20:45:55.280] [auto] Пробую (1/20): Hostfakesplit → Google
+[2026-12-22 20:45:55.327] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:45:55.327] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:45:55.327] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:45:55.327] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:45:55.327] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:45:55.327] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:45:57.308] [auto] Результат: Hostfakesplit → Google — 0/3 (YouTube: нет — ошибка TLS, Discord: нет — ошибка TLS, X (Twitter): нет — ошибка TLS)
+[2026-12-22 20:45:57.542] [auto] Пробую (2/20): Fake + multidisorder
+[2026-12-22 20:45:57.573] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:45:57.573] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:45:57.573] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:45:57.573] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:45:57.589] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:45:57.589] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:05.748] [auto] Результат: Fake + multidisorder — 1/3 (YouTube: да, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:46:06.044] [auto] Пробую (3/20): Send → syndata → fake → split
+[2026-12-22 20:46:06.091] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:06.231] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:06.247] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:06.247] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:06.294] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:06.294] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:14.250] [auto] Результат: Send → syndata → fake → split — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — ошибка сети, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:46:14.484] [auto] Пробую (4/20): Окно wssize 1:6
+[2026-12-22 20:46:14.515] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:14.515] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:14.515] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:14.515] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:14.515] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:14.515] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:17.853] [auto] Результат: Окно wssize 1:6 — 2/3 (YouTube: да, Discord: да, X (Twitter): нет — ошибка сети)
+[2026-12-22 20:46:18.087] [auto] Пробую (5/20): Hostfakesplit → VK
+[2026-12-22 20:46:18.103] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:18.119] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:18.119] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:18.119] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:18.119] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:18.119] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:20.084] [auto] Результат: Hostfakesplit → VK — 0/3 (YouTube: нет — ошибка TLS, Discord: нет — ошибка TLS, X (Twitter): нет — ошибка TLS)
+[2026-12-22 20:46:20.318] [auto] Пробую (6/20): Fake + seqovl 681
+[2026-12-22 20:46:20.349] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:20.349] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:20.349] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:20.349] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:20.349] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:20.349] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:28.524] [auto] Результат: Fake + seqovl 681 — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:46:28.914] [auto] Пробую (7/20): Двойной fake (Google + VK)
+[2026-12-22 20:46:28.992] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:28.992] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:28.992] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:29.007] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:29.007] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:29.007] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:37.119] [auto] Результат: Двойной fake (Google + VK) — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:46:37.353] [auto] Пробую (8/20): Fake autottl + multisplit
+[2026-12-22 20:46:37.385] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:37.385] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:37.385] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:37.385] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:37.385] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:37.400] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:45.559] [auto] Результат: Fake autottl + multisplit — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:46:45.809] [auto] Пробую (9/20): Fake + fakedsplit (ts)
+[2026-12-22 20:46:45.840] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:45.840] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:45.840] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:45.840] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:45.840] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:45.840] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:54.014] [auto] Результат: Fake + fakedsplit (ts) — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:46:54.248] [auto] Пробую (10/20): Fake dupsid + split (SLD)
+[2026-12-22 20:46:54.264] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:54.279] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:54.279] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:54.279] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:54.279] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:54.279] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:46:57.477] [auto] Результат: Fake dupsid + split (SLD) — 2/3 (YouTube: да, Discord: да, X (Twitter): нет — ошибка сети)
+[2026-12-22 20:46:57.727] [auto] Пробую (11/20): Fake badsum + multidisorder
+[2026-12-22 20:46:57.743] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:46:57.758] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:46:57.758] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:46:57.758] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:46:57.758] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:46:57.758] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:01.783] [auto] Результат: Fake badsum + multidisorder — 2/3 (YouTube: да, Discord: да, X (Twitter): нет — ошибка сети)
+[2026-12-22 20:47:02.017] [auto] Пробую (12/20): Fake + seqovl 664
+[2026-12-22 20:47:02.033] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:02.048] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:02.048] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:02.048] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:02.048] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:02.048] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:10.238] [auto] Результат: Fake + seqovl 664 — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:47:10.488] [auto] Пробую (13/20): Hostfakesplit → Microsoft
+[2026-12-22 20:47:10.504] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:10.519] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:10.519] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:10.519] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:10.519] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:10.519] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:12.485] [auto] Результат: Hostfakesplit → Microsoft — 0/3 (YouTube: нет — ошибка TLS, Discord: нет — ошибка TLS, X (Twitter): нет — ошибка TLS)
+[2026-12-22 20:47:12.734] [auto] Пробую (14/20): Hostfakesplit + wssize
+[2026-12-22 20:47:12.750] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:12.766] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:12.766] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:12.766] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:12.766] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:12.766] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:14.731] [auto] Результат: Hostfakesplit + wssize — 0/3 (YouTube: нет — ошибка TLS, Discord: нет — ошибка TLS, X (Twitter): нет — ошибка TLS)
+[2026-12-22 20:47:14.981] [auto] Пробую (15/20): Fake Сбербанк + multidisorder
+[2026-12-22 20:47:14.996] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:15.012] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:15.012] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:15.012] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:15.012] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:15.012] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:23.186] [auto] Результат: Fake Сбербанк + multidisorder — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:47:23.420] [auto] Пробую (16/20): Fake dupsid + multidisorder 2
+[2026-12-22 20:47:23.436] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:23.452] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:23.452] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:23.452] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:23.452] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:23.452] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:31.626] [auto] Результат: Fake dupsid + multidisorder 2 — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:47:31.860] [auto] Пробую (17/20): Multidisorder по SNI-меткам
+[2026-12-22 20:47:31.876] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:31.891] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:31.891] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:31.891] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:31.891] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:31.891] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:40.081] [auto] Результат: Multidisorder по SNI-меткам — 1/3 (YouTube: да, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:47:40.315] [auto] Пробую (18/20): Hostfakesplit VK + wssize
+[2026-12-22 20:47:40.331] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:40.346] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:40.346] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:40.346] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:40.346] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:40.346] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:42.312] [auto] Результат: Hostfakesplit VK + wssize — 0/3 (YouTube: нет — ошибка TLS, Discord: нет — ошибка TLS, X (Twitter): нет — ошибка TLS)
+[2026-12-22 20:47:42.562] [auto] Пробую (19/20): Seqovl 652 без fake
+[2026-12-22 20:47:42.577] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:42.593] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:42.593] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:42.593] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:42.593] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:42.593] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:50.767] [auto] Результат: Seqovl 652 без fake — 1/3 (YouTube: да, Discord: нет — таймаут TLS, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:47:51.017] [auto] Пробую (20/20): Send → syndata → fake badack → split
+[2026-12-22 20:47:51.032] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:47:51.048] [winws2] we have 4 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:47:51.048] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:47:51.048] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:47:51.048] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:47:51.048] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:47:59.222] [auto] Результат: Send → syndata → fake badack → split — 0/3 (YouTube: нет — таймаут TLS, Discord: нет — ошибка сети, X (Twitter): нет — таймаут TLS)
+[2026-12-22 20:47:59.503] [auto] Ни одна из 20 стратегий не открыла все выбранные сайты.
+[2026-12-22 20:48:34.541] [auto] Telegram-прокси включён на 127.0.0.1:1443. Нажмите «Открыть в Telegram».
+[2026-12-22 20:48:57.598] [auto] Telegram-прокси выключен.
+[2026-12-22 20:49:10.764] [auto] Полный автомат: RKN-хостлист, автохостлист, dynamic TTL и split-WARP.
+[2026-12-22 20:49:10.764] [auto] Автомат: WARP недоступен на Windows 7/8 — работаю только с DPI (RKN, автохостлист, dynamic TTL).
+[2026-12-22 20:49:10.764] [auto] Автомат: подбираю DPI-стратегию с хостлистами РКН и авто-TTL…
+[2026-12-22 20:49:12.309] [auto] Автомат: пробую Hostfakesplit → Google (1/20)…
+[2026-12-22 20:49:12.355] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:12.371] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:12.371] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:12.371] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:12.371] [winws2] loading plain text list
+[2026-12-22 20:49:12.371] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:12.371] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:12.371] [winws2] loading plain text list
+[2026-12-22 20:49:12.371] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:12.371] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:12.371] [winws2] loading plain text list
+[2026-12-22 20:49:12.371] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:12.371] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:12.371] [winws2] loading plain text list
+[2026-12-22 20:49:12.527] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:12.527] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:12.527] [winws2] loading plain text list
+[2026-12-22 20:49:12.527] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:12.527] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:12.527] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:12.527] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:49:14.539] [auto] Автомат: пробую Fake + multidisorder (2/20)…
+[2026-12-22 20:49:14.571] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:14.571] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:14.571] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:14.586] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:14.586] [winws2] loading plain text list
+[2026-12-22 20:49:14.586] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:14.586] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:14.586] [winws2] loading plain text list
+[2026-12-22 20:49:14.586] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:14.586] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:14.586] [winws2] loading plain text list
+[2026-12-22 20:49:14.586] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:14.586] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:14.586] [winws2] loading plain text list
+[2026-12-22 20:49:14.727] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:14.727] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:14.727] [winws2] loading plain text list
+[2026-12-22 20:49:14.727] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:14.742] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:14.742] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:14.742] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:49:22.776] [auto] Автомат: Fake + multidisorder — 1 из 20.
+[2026-12-22 20:49:23.119] [auto] Автомат: пробую Send → syndata → fake → split (3/20)…
+[2026-12-22 20:49:23.166] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:23.182] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:23.182] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:23.197] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:23.197] [winws2] loading plain text list
+[2026-12-22 20:49:23.197] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:23.197] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:23.197] [winws2] loading plain text list
+[2026-12-22 20:49:23.197] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:23.197] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:23.197] [winws2] loading plain text list
+[2026-12-22 20:49:23.197] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:23.197] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:23.197] [winws2] loading plain text list
+[2026-12-22 20:49:23.338] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:23.338] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:23.338] [winws2] loading plain text list
+[2026-12-22 20:49:23.338] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:23.369] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:23.369] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:23.369] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:49:31.621] [auto] Автомат: пробую Окно wssize 1:6 (4/20)…
+[2026-12-22 20:49:31.653] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:31.668] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:31.668] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:31.668] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:31.668] [winws2] loading plain text list
+[2026-12-22 20:49:31.668] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:31.668] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:31.668] [winws2] loading plain text list
+[2026-12-22 20:49:31.668] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:31.668] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:31.668] [winws2] loading plain text list
+[2026-12-22 20:49:31.668] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:31.668] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:31.668] [winws2] loading plain text list
+[2026-12-22 20:49:31.809] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:31.809] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:31.809] [winws2] loading plain text list
+[2026-12-22 20:49:31.809] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:31.809] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:31.824] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:31.824] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:49:35.771] [auto] Автомат: Окно wssize 1:6 — 2 из 20.
+[2026-12-22 20:49:36.021] [auto] Автомат: пробую Hostfakesplit → VK (5/20)…
+[2026-12-22 20:49:36.052] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:36.067] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:36.067] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:36.067] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:36.067] [winws2] loading plain text list
+[2026-12-22 20:49:36.067] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:36.067] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:36.067] [winws2] loading plain text list
+[2026-12-22 20:49:36.067] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:36.067] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:36.067] [winws2] loading plain text list
+[2026-12-22 20:49:36.067] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:36.067] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:36.067] [winws2] loading plain text list
+[2026-12-22 20:49:36.223] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:36.223] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:36.223] [winws2] loading plain text list
+[2026-12-22 20:49:36.223] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:36.223] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:36.223] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:36.223] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:49:38.267] [auto] Автомат: пробую Fake + seqovl 681 (6/20)…
+[2026-12-22 20:49:38.298] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:38.298] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:38.298] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:38.298] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:38.298] [winws2] loading plain text list
+[2026-12-22 20:49:38.298] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:38.298] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:38.298] [winws2] loading plain text list
+[2026-12-22 20:49:38.298] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:38.314] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:38.314] [winws2] loading plain text list
+[2026-12-22 20:49:38.314] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:38.314] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:38.314] [winws2] loading plain text list
+[2026-12-22 20:49:38.454] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:38.454] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:38.454] [winws2] loading plain text list
+[2026-12-22 20:49:38.454] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:38.454] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:38.454] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:38.454] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:49:46.722] [auto] Автомат: пробую Двойной fake (Google + VK) (7/20)…
+[2026-12-22 20:49:46.753] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:46.753] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:46.753] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:46.769] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:46.769] [winws2] loading plain text list
+[2026-12-22 20:49:46.769] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:46.769] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:46.769] [winws2] loading plain text list
+[2026-12-22 20:49:46.769] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:46.769] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:46.769] [winws2] loading plain text list
+[2026-12-22 20:49:46.769] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:46.769] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:46.769] [winws2] loading plain text list
+[2026-12-22 20:49:46.909] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:46.909] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:46.909] [winws2] loading plain text list
+[2026-12-22 20:49:46.909] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:46.909] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:46.909] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:46.909] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:49:55.162] [auto] Автомат: пробую Fake autottl + multisplit (8/20)…
+[2026-12-22 20:49:55.193] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:49:55.193] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:49:55.193] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:49:55.193] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:55.193] [winws2] loading plain text list
+[2026-12-22 20:49:55.193] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:49:55.193] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:55.193] [winws2] loading plain text list
+[2026-12-22 20:49:55.193] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:49:55.209] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:55.209] [winws2] loading plain text list
+[2026-12-22 20:49:55.209] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:49:55.209] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:55.209] [winws2] loading plain text list
+[2026-12-22 20:49:55.333] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:49:55.333] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:55.333] [winws2] loading plain text list
+[2026-12-22 20:49:55.333] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:49:55.349] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:49:55.349] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:49:55.349] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:03.711] [auto] Автомат: пробую Fake + fakedsplit (ts) (9/20)…
+[2026-12-22 20:50:03.757] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:03.773] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:03.773] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:03.789] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:03.789] [winws2] loading plain text list
+[2026-12-22 20:50:03.789] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:03.789] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:03.789] [winws2] loading plain text list
+[2026-12-22 20:50:03.789] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:03.789] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:03.789] [winws2] loading plain text list
+[2026-12-22 20:50:03.789] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:03.789] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:03.789] [winws2] loading plain text list
+[2026-12-22 20:50:03.945] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:03.945] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:03.945] [winws2] loading plain text list
+[2026-12-22 20:50:03.945] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:03.960] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:03.960] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:03.960] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:12.166] [auto] Автомат: пробую Fake dupsid + split (SLD) (10/20)…
+[2026-12-22 20:50:12.197] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:12.213] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:12.213] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:12.213] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:12.213] [winws2] loading plain text list
+[2026-12-22 20:50:12.213] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:12.213] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:12.213] [winws2] loading plain text list
+[2026-12-22 20:50:12.213] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:12.228] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:12.228] [winws2] loading plain text list
+[2026-12-22 20:50:12.228] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:12.228] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:12.228] [winws2] loading plain text list
+[2026-12-22 20:50:12.369] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:12.369] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:12.369] [winws2] loading plain text list
+[2026-12-22 20:50:12.369] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:12.369] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:12.369] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:12.369] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:15.379] [auto] Автомат: Fake dupsid + split (SLD) — 2 из 20.
+[2026-12-22 20:50:15.613] [auto] Автомат: пробую Fake badsum + multidisorder (11/20)…
+[2026-12-22 20:50:15.645] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:15.645] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:15.645] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:15.660] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:15.660] [winws2] loading plain text list
+[2026-12-22 20:50:15.660] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:15.660] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:15.660] [winws2] loading plain text list
+[2026-12-22 20:50:15.660] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:15.660] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:15.660] [winws2] loading plain text list
+[2026-12-22 20:50:15.660] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:15.660] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:15.660] [winws2] loading plain text list
+[2026-12-22 20:50:15.801] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:15.801] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:15.801] [winws2] loading plain text list
+[2026-12-22 20:50:15.801] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:15.816] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:15.816] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:15.816] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:18.874] [auto] Автомат: Fake badsum + multidisorder — 2 из 20.
+[2026-12-22 20:50:19.123] [auto] Автомат: пробую Fake + seqovl 664 (12/20)…
+[2026-12-22 20:50:19.155] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:19.155] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:19.155] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:19.170] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:19.170] [winws2] loading plain text list
+[2026-12-22 20:50:19.170] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:19.170] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:19.170] [winws2] loading plain text list
+[2026-12-22 20:50:19.170] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:19.170] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:19.170] [winws2] loading plain text list
+[2026-12-22 20:50:19.170] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:19.170] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:19.170] [winws2] loading plain text list
+[2026-12-22 20:50:19.311] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:19.311] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:19.311] [winws2] loading plain text list
+[2026-12-22 20:50:19.311] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:19.311] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:19.311] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:19.311] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:27.563] [auto] Автомат: пробую Hostfakesplit → Microsoft (13/20)…
+[2026-12-22 20:50:27.594] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:27.594] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:27.594] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:27.610] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:27.610] [winws2] loading plain text list
+[2026-12-22 20:50:27.610] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:27.610] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:27.610] [winws2] loading plain text list
+[2026-12-22 20:50:27.610] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:27.610] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:27.610] [winws2] loading plain text list
+[2026-12-22 20:50:27.610] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:27.610] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:27.610] [winws2] loading plain text list
+[2026-12-22 20:50:27.750] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:27.750] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:27.750] [winws2] loading plain text list
+[2026-12-22 20:50:27.750] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:27.750] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:27.750] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:27.750] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:30.574] [auto] Автомат: пробую Hostfakesplit + wssize (14/20)…
+[2026-12-22 20:50:30.605] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:30.605] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:30.605] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:30.605] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:30.605] [winws2] loading plain text list
+[2026-12-22 20:50:30.605] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:30.605] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:30.605] [winws2] loading plain text list
+[2026-12-22 20:50:30.605] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:30.605] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:30.605] [winws2] loading plain text list
+[2026-12-22 20:50:30.621] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:30.621] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:30.621] [winws2] loading plain text list
+[2026-12-22 20:50:30.761] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:30.761] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:30.761] [winws2] loading plain text list
+[2026-12-22 20:50:30.761] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:30.761] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:30.761] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:30.761] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:32.820] [auto] Автомат: пробую Fake Сбербанк + multidisorder (15/20)…
+[2026-12-22 20:50:32.883] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:32.883] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:32.883] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:32.914] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:32.914] [winws2] loading plain text list
+[2026-12-22 20:50:32.914] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:32.914] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:32.914] [winws2] loading plain text list
+[2026-12-22 20:50:32.914] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:32.914] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:32.914] [winws2] loading plain text list
+[2026-12-22 20:50:32.914] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:32.914] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:32.914] [winws2] loading plain text list
+[2026-12-22 20:50:33.070] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:33.070] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:33.070] [winws2] loading plain text list
+[2026-12-22 20:50:33.070] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:33.070] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:33.085] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:33.085] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:41.275] [auto] Автомат: пробую Fake dupsid + multidisorder 2 (16/20)…
+[2026-12-22 20:50:41.307] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:41.307] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:41.307] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:41.307] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:41.307] [winws2] loading plain text list
+[2026-12-22 20:50:41.322] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:41.322] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:41.322] [winws2] loading plain text list
+[2026-12-22 20:50:41.322] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:41.322] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:41.322] [winws2] loading plain text list
+[2026-12-22 20:50:41.322] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:41.322] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:41.322] [winws2] loading plain text list
+[2026-12-22 20:50:41.463] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:41.463] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:41.463] [winws2] loading plain text list
+[2026-12-22 20:50:41.463] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:41.463] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:41.463] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:41.463] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:49.715] [auto] Автомат: пробую Multidisorder по SNI-меткам (17/20)…
+[2026-12-22 20:50:49.746] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:49.746] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:49.746] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:49.762] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:49.762] [winws2] loading plain text list
+[2026-12-22 20:50:49.762] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:49.762] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:49.762] [winws2] loading plain text list
+[2026-12-22 20:50:49.762] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:49.762] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:49.762] [winws2] loading plain text list
+[2026-12-22 20:50:49.762] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:49.762] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:49.762] [winws2] loading plain text list
+[2026-12-22 20:50:49.902] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:49.902] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:49.902] [winws2] loading plain text list
+[2026-12-22 20:50:49.902] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:49.918] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:49.918] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:49.918] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:50:57.936] [auto] Автомат: Multidisorder по SNI-меткам — 1 из 20.
+[2026-12-22 20:50:58.170] [auto] Автомат: пробую Hostfakesplit VK + wssize (18/20)…
+[2026-12-22 20:50:58.202] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:50:58.202] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:50:58.202] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:50:58.217] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:58.217] [winws2] loading plain text list
+[2026-12-22 20:50:58.217] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:50:58.217] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:58.217] [winws2] loading plain text list
+[2026-12-22 20:50:58.217] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:50:58.217] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:58.217] [winws2] loading plain text list
+[2026-12-22 20:50:58.217] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:50:58.217] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:58.217] [winws2] loading plain text list
+[2026-12-22 20:50:58.373] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:50:58.373] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:58.373] [winws2] loading plain text list
+[2026-12-22 20:50:58.373] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:50:58.420] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:50:58.420] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:50:58.420] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:51:00.479] [auto] Автомат: пробую Seqovl 652 без fake (19/20)…
+[2026-12-22 20:51:00.573] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:51:00.588] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:51:00.588] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:51:00.588] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:51:00.588] [winws2] loading plain text list
+[2026-12-22 20:51:00.588] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:51:00.588] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:51:00.588] [winws2] loading plain text list
+[2026-12-22 20:51:00.588] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:51:00.588] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:00.588] [winws2] loading plain text list
+[2026-12-22 20:51:00.588] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:00.604] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:51:00.604] [winws2] loading plain text list
+[2026-12-22 20:51:00.744] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:51:00.744] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:51:00.744] [winws2] loading plain text list
+[2026-12-22 20:51:00.744] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:51:00.744] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:51:00.744] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:51:00.744] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:51:08.700] [auto] Автомат: Seqovl 652 без fake — 1 из 20.
+[2026-12-22 20:51:08.934] [auto] Автомат: пробую Send → syndata → fake badack → split (20/20)…
+[2026-12-22 20:51:08.966] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:51:08.966] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:51:08.966] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:51:08.981] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:51:08.981] [winws2] loading plain text list
+[2026-12-22 20:51:08.981] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:51:08.981] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:51:08.981] [winws2] loading plain text list
+[2026-12-22 20:51:08.981] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:51:08.981] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:08.981] [winws2] loading plain text list
+[2026-12-22 20:51:08.981] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:08.981] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:51:08.981] [winws2] loading plain text list
+[2026-12-22 20:51:09.122] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:51:09.122] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:51:09.122] [winws2] loading plain text list
+[2026-12-22 20:51:09.122] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:51:09.122] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:51:09.122] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:51:09.122] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:51:17.374] [auto] Автомат: DPI-этап — ни одна стратегия не улучшила доступ.
+[2026-12-22 20:51:17.390] [auto] Автомат: подходящей стратегии не найдено; пробую запустить Hostfakesplit → Google для частичного DPI-обхода.
+[2026-12-22 20:51:17.421] [winws2] github version v1.0.9 (7ed891086e276c9b749825d4d4b4d4e23180a593) lua_compat_ver 6
+[2026-12-22 20:51:17.436] [winws2] we have 5 user defined desync profile(s) and default low priority profile 0
+[2026-12-22 20:51:17.436] [winws2] we have 0 user defined desync template(s)
+[2026-12-22 20:51:17.436] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:51:17.436] [winws2] loading plain text list
+[2026-12-22 20:51:17.436] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-domains.txt
+[2026-12-22 20:51:17.436] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:51:17.436] [winws2] loading plain text list
+[2026-12-22 20:51:17.436] [winws2] Loaded 0 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/autohost-domains.txt
+[2026-12-22 20:51:17.436] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:17.436] [winws2] loading plain text list
+[2026-12-22 20:51:17.436] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:17.436] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:51:17.436] [winws2] loading plain text list
+[2026-12-22 20:51:17.577] [winws2] Loaded 174305 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/lists/rkn-domains.txt
+[2026-12-22 20:51:17.592] [winws2] Loading ipset C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:51:17.592] [winws2] loading plain text list
+[2026-12-22 20:51:17.592] [winws2] Loaded 0 ip/subnets from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/warp-exclude-ips.txt
+[2026-12-22 20:51:17.592] [winws2] windivert initialized. capture is started.
+[2026-12-22 20:51:17.592] [winws2] LUA v5.1 LuaJIT 2.1.1756211046 OpenResty
+[2026-12-22 20:51:17.592] [winws2] JIT: ON SSE3 SSE4.1 fold cse dce fwd dse narrow loop abc sink fuse
+[2026-12-22 20:51:19.152] [winws2] Loading hostlist C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:19.152] [winws2] loading plain text list
+[2026-12-22 20:51:19.152] [winws2] Loaded 7 hosts from C:/Zapret2Auto_v5_test/engine/zapret2auto/auto/probe-domains.txt
+[2026-12-22 20:51:25.892] [auto] Автомат: YouTube после DPI недоступен (ошибка TLS).
+[2026-12-22 20:51:26.079] [auto] Автомат: Discord после DPI недоступен (ошибка TLS).
+[2026-12-22 20:51:26.266] [auto] Автомат: X (Twitter) после DPI недоступен (ошибка TLS).
+[2026-12-22 20:51:26.609] [auto] Автомат: Telegram после DPI недоступен (ошибка TLS).
+[2026-12-22 20:51:26.984] [auto] Автомат: Instagram после DPI недоступен (таймаут TLS).
+[2026-12-22 20:51:27.140] [auto] Автомат: Patreon после DPI недоступен (ошибка TLS).
+[2026-12-22 20:51:35.174] [auto] Автомат: RuTracker после DPI недоступен (таймаут TLS).
+[2026-12-22 20:51:35.174] [auto] Автомат: есть недоступные направления (youtube.com, discord.com, x.com, telegram.org, instagram.com, patreon.com, rutracker.org), но WARP-фолбэк не подключён.
+[2026-12-22 20:51:35.189] [auto] Полный автомат включён: DPI — Hostfakesplit → Google; WARP — недоступен.
+[2026-12-22 20:52:02.630] [auto] Полный автомат: выключаю DPI и выборочный WARP…
+[2026-12-22 20:52:02.926] [auto] Полный автомат выключен. Проверяю доступ заново.
+[2026-12-22 20:52:02.942] [auto] Проверяю доступ без обхода…
+[2026-12-22 20:52:04.408] [auto] Напрямую недоступны: X (Twitter). Можно запускать автоподбор.

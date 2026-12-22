@@ -1,0 +1,19 @@
+TgWsProxy (Flowseal/tg-ws-proxy) — provenance
+==============================================
+File: ../tgws/TgWsProxy.exe
+Version: v1.12.0 official Windows amd64 release asset
+Source: https://github.com/Flowseal/tg-ws-proxy
+License: MIT, see ../tgws/LICENSE.tgws.txt
+SHA-256: 859575ced24c65fadfa189bef8c75611f3f0a149633e553320434625fa84d67a
+
+Windows 7/8 alternate asset: ../tgws/TgWsProxy_win7.exe (official
+TgWsProxy_windows_7_64bit.exe v1.12.0), SHA-256
+da923b8834e51304cdf70d4bd34da6f6ffad0ed8dfab500c9b3489b42bc55b4a.
+TelegramProxyService chooses it when Environment.OSVersion.Major < 10 and
+copies it under the same runtime name TgWsProxy.exe.
+
+The executable is the unmodified GitHub release asset. Zapret2 Auto runs it in
+portable mode from %LOCALAPPDATA%\Zapret2Auto\tgws with a generated config and
+talks to it only through its loopback listener. It relays Telegram MTProto over
+WebSocket/TLS; it is not a general VPN and only affects Telegram when the user
+adds its tg://proxy link to Telegram Desktop.

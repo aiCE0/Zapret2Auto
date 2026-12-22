@@ -1,0 +1,13 @@
+# Developer-only toolchain, downloaded sources and local test artifacts
+_vendor/
+build/
+dist/
+release/
+docs/live-test-log*.txt
+
+# Build / local state
+*.user
+*.tmp
+engine/auto-active.cfg
+engine/engine-info.ini.tmp
+engine/zapret2auto/auto/
